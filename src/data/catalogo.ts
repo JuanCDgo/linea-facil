@@ -6,9 +6,11 @@ export interface AppCatalogo {
   subtitulo: string;
   badge: string;
   badgeTipo: 'coral' | 'cobalto';
+  destacada?: boolean;
   descripcion: string;
   beneficios: string[];
   urlDemo: string;
+  urlCatalogoPublico?: string;
   mensajeConsulta: string;
 }
 
@@ -30,6 +32,24 @@ export interface PackCatalogo {
 export const WHATSAPP_CONTACTO = '';
 
 export const APPS_LINEA_FACIL: AppCatalogo[] = [
+  {
+    id: 'tienda-facil',
+    nombre: 'TiendaFácil',
+    subtitulo: 'CATÁLOGO PÚBLICO + VENTAS + STOCK + CAJA',
+    badge: 'DESTACADA',
+    badgeTipo: 'coral',
+    destacada: true,
+    descripcion:
+      'Tu tienda completa en el celular: vidriera online para clientes, punto de venta, stock con vencimientos, pedidos con seña y caja diaria.',
+    beneficios: [
+      'Catálogo público con pedidos por WhatsApp',
+      'POS rápido, stock y alertas de vencimiento',
+      'Pedidos con seña, caja diaria y respaldo JSON',
+    ],
+    urlDemo: 'https://juancdgo.github.io/tienda-facil/',
+    urlCatalogoPublico: 'https://juancdgo.github.io/tienda-facil/?catalogo=publico',
+    mensajeConsulta: 'Hola! Quiero consultar por TiendaFacil para mi negocio.',
+  },
   {
     id: 'kiosco-facil',
     nombre: 'KioscoFácil',

@@ -182,6 +182,11 @@ button {
   color: var(--on-cobalt);
 }
 
+.lf-btn-coral {
+  background: var(--coral);
+  color: var(--on-coral);
+}
+
 .lf-btn-emerald {
   background: var(--emerald);
   color: var(--on-emerald);
@@ -444,6 +449,30 @@ button {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 10px;
+}
+
+.lf-card-featured {
+  border-top: 6px solid var(--coral);
+}
+
+.lf-card-actions-three {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 720px) {
+  .lf-card-featured {
+    grid-column: 1 / -1;
+  }
+
+  .lf-check-list-featured {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .lf-card-actions-three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 /* Pack Negocios */

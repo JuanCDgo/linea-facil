@@ -146,7 +146,10 @@ export function App(): React.JSX.Element {
 
               <div className="lf-grid">
                 {APPS_LINEA_FACIL.map((app) => (
-                  <article key={app.id} className="lf-card">
+                  <article
+                    key={app.id}
+                    className={`lf-card ${app.destacada ? 'lf-card-featured' : ''}`}
+                  >
                     <div className="lf-card-top">
                       <div>
                         <h3>{app.nombre}</h3>
@@ -157,7 +160,7 @@ export function App(): React.JSX.Element {
 
                     <p className="lf-card-desc">{app.descripcion}</p>
 
-                    <ul className="lf-check-list">
+                    <ul className={`lf-check-list ${app.destacada ? 'lf-check-list-featured' : ''}`}>
                       {app.beneficios.map((item) => (
                         <li key={item}>
                           <CheckSquare size={16} />
@@ -166,16 +169,29 @@ export function App(): React.JSX.Element {
                       ))}
                     </ul>
 
-                    <div className="lf-card-actions">
+                    <div
+                      className={`lf-card-actions ${app.urlCatalogoPublico ? 'lf-card-actions-three' : ''}`}
+                    >
                       <a
                         href={app.urlDemo}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="lf-btn lf-btn-cobalt"
+                        className={`lf-btn ${app.destacada ? 'lf-btn-coral' : 'lf-btn-cobalt'}`}
                       >
                         <span>ABRIR APP</span>
                         <ExternalLink size={15} />
                       </a>
+                      {app.urlCatalogoPublico ? (
+                        <a
+                          href={app.urlCatalogoPublico}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="lf-btn lf-btn-cobalt"
+                        >
+                          <span>VER CATÁLOGO</span>
+                          <ExternalLink size={15} />
+                        </a>
+                      ) : null}
                       <a
                         href={construirUrlWhatsapp(app.mensajeConsulta)}
                         target="_blank"
