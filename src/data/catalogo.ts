@@ -60,6 +60,21 @@ export const APPS_LINEA_FACIL: AppCatalogo[] = [
     urlDemo: 'https://juancdgo.github.io/vence-facil/',
     mensajeConsulta: 'Hola! Quiero consultar por VenceFacil para mi negocio.',
   },
+  {
+    id: 'placa-facil',
+    nombre: 'PlacaFácil',
+    subtitulo: 'CARTELES Y OFERTAS SIN MARCA DE AGUA',
+    badge: 'PRUEBA 15 DÍAS',
+    badgeTipo: 'coral',
+    descripcion: 'Placas de ofertas, listas de precios, carteles de góndola A4 y QR de cobro offline.',
+    beneficios: [
+      'Story 9:16, Post 4:5 y PDF A4',
+      'Carteles de góndola recortables',
+      'QR Alias offline y WhatsApp limpio',
+    ],
+    urlDemo: 'https://juancdgo.github.io/placa-facil/',
+    mensajeConsulta: 'Hola! Quiero consultar por PlacaFacil para mi negocio.',
+  },
 ];
 
 export const PACKS_NEGOCIOS: PackCatalogo[] = [
